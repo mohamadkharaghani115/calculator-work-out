@@ -26,3 +26,5 @@ function calculator(num1,cal,num2) {
   console.log("نتیجه :" + result);
   return result;
 }//استاد کد در console.log کار نمیکند 
+
+console.log(calculator(num1,cal,num2));
